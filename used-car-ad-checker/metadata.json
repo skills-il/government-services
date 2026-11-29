@@ -1,0 +1,57 @@
+{
+  "display_name": {
+    "he": "בודק מודעת רכב יד שנייה",
+    "en": "Used Car Ad Checker"
+  },
+  "display_description": {
+    "he": "אינו שומת רכב. משווה מודעה למכירת רכב יד שנייה לנתוני משרד התחבורה לפי מספר הרישוי, ומפיק דוח פערים: מה המוכר כתב (שנה, קילומטראז', יד, צבע, דלק, ללא תאונות, פרטי, טסט) מול מה שרשום, ומה זה אומר לקונה. מוסיף ריקולים פתוחים, רכב שירד מהכביש, רכב לא פעיל או יבוא אישי, שאלות למוכר ורשימת בדיקה למכון הבדיקה. השתמשו כשמצאתם מודעה ביד2, בפייסבוק או בוואטסאפ ורוצים לדעת אם היא תואמת לרישום לפני שנוסעים לראות את הרכב. תופס קילומטראז' נמוך מזה שנרשם בטסט האחרון ובעלות של חברה או ליסינג במודעה של 'פרטי'. לא נותן מחיר, שווי או חוות דעת על מצב הרכב. לא מתאים לטסט, חידוש רישיון, העברת בעלות ושעבודים (השתמשו ב-israeli-vehicle-manager) או לכתיבת מודעה למכירה (השתמשו ב-yad2-second-hand-trader).",
+    "en": "Not a vehicle appraisal. Compares a used-car ad with Ministry of Transport open data by licence plate and writes a mismatch report: what the seller wrote (year, km, hand, colour, fuel, accident-free, private, test) against the record, and what each gap means for a buyer. Adds open safety recalls, scrapped, inactive or personal-import status, questions for the seller and a checklist for the inspection garage. Use when you found an ad on Yad2, Facebook or WhatsApp and want to know whether it matches the registry before you drive out to see the car. Catches km below the last test reading and company or lease ownership in a 'private' ad. Gives no price, value or opinion on the car's condition. Do NOT use for tests, licence renewal, ownership transfer or liens (use israeli-vehicle-manager) or for writing a sale listing (use yad2-second-hand-trader)."
+  },
+  "tags": {
+    "he": [
+      "רכב-יד-שנייה",
+      "מודעת-רכב",
+      "מספר-רישוי",
+      "משרד-התחבורה",
+      "ריקול",
+      "ישראל"
+    ],
+    "en": [
+      "used-car",
+      "car-ad",
+      "license-plate",
+      "ministry-of-transport",
+      "recall",
+      "israel"
+    ]
+  },
+  "author": "skills-il",
+  "version": "1.0.0",
+  "category": "government-services",
+  "supported_agents": [
+    "claude-code",
+    "cursor",
+    "github-copilot",
+    "windsurf",
+    "opencode",
+    "codex",
+    "openclaw",
+    "antigravity",
+    "gemini-cli",
+    "grok-build",
+    "chatgpt",
+    "claude-ai",
+    "claude-desktop",
+    "manus",
+    "gemini-spark",
+    "grok"
+  ],
+  "volatility": "versioned",
+  "authoritative_sources": [
+    { "url": "https://data.gov.il/api/3/action/package_show?id=private-and-commercial-vehicles", "type": "regulator", "language": "he" },
+    { "url": "https://data.gov.il/api/3/action/package_show?id=shinui_mivne", "type": "regulator", "language": "he" },
+    { "url": "https://data.gov.il/api/3/action/package_show?id=hagbalat_recall", "type": "regulator", "language": "he" },
+    { "url": "https://www.gov.il/he/service/recall-vehicle", "type": "regulator", "language": "he" }
+  ],
+  "domain_checklist_version": 1
+}

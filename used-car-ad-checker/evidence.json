@@ -1,0 +1,739 @@
+{
+  "skill_slug": "used-car-ad-checker",
+  "schemaVersion": "1.0",
+  "generated_at": "2026-11-30",
+  "claims": [
+    {
+      "id": "registry-resource",
+      "claim": "The registry dataset private-and-commercial-vehicles has resource 053cea08-09bc-40ec-8f7a-156f0677aff3 and a continuation resource 0866573c-40cd-4ca8-91d2-9dd2d7a492e5",
+      "claim_type": "api-endpoint",
+      "source_url": "https://data.gov.il/api/3/action/package_show?id=private-and-commercial-vehicles",
+      "source_fetched_at": "2026-11-29T22:11:21Z",
+      "raw_snippet": "\"id\": \"053cea08-09bc-40ec-8f7a-156f0677aff3\"",
+      "confidence": "high"
+    },
+    {
+      "id": "registry-continuation",
+      "claim": "Registry continuation resource id",
+      "claim_type": "api-endpoint",
+      "source_url": "https://data.gov.il/api/3/action/package_show?id=private-and-commercial-vehicles",
+      "source_fetched_at": "2026-11-29T22:11:21Z",
+      "raw_snippet": "\"id\": \"0866573c-40cd-4ca8-91d2-9dd2d7a492e5\"",
+      "confidence": "high"
+    },
+    {
+      "id": "registry-continuation-fields",
+      "claim": "The continuation resource adds only codes such as tyre load and speed codes",
+      "claim_type": "feature",
+      "source_url": "https://data.gov.il/api/3/action/package_show?id=private-and-commercial-vehicles",
+      "source_fetched_at": "2026-11-29T22:11:21Z",
+      "raw_snippet": "עם השדות הנוספים הבאים: קוד תוצר, קוד דגם, סוג דגם, קוד עומס צמיג קדמי, קוד עומס צמיג אחורי, קוד מהירות צמיג קדמי, קוד מהירות צמיג אחורי",
+      "confidence": "high",
+      "verified_via": "api",
+      "verified_at": "2026-11-29T22:11:21Z",
+      "verification_note": "CKAN package_show returns Hebrew as JSON \\u escapes; snippet is the decoded value of resources[1].notes, read after json decoding."
+    },
+    {
+      "id": "registry-scope",
+      "claim": "Registry covers active private vehicles from manufacture year 1996 and active commercial vehicles up to 3,500 kg from manufacture year 1998",
+      "claim_type": "threshold",
+      "source_url": "https://www.gov.il/he/Departments/DynamicCollectors/private-and-commercial-vehicles",
+      "source_fetched_at": "2026-11-29T22:07:41Z",
+      "raw_snippet": "מאגר זה מכיל מידע רשמי הכולל את המפרט הטכני של מספרי רישוי של כלי הרכב הפעילים הפרטיים משנת יצור 1996 ומעלה ומספרי הרישוי של כלי הרכב הפעילים המסחריים במשקל עד 3,500 ק\"ג משנת יצור 1998 ומעלה.",
+      "confidence": "high",
+      "verified_via": "browser",
+      "verified_at": "2026-11-29T22:07:41Z",
+      "verification_note": "gov.il is behind Cloudflare and blocks curl; read in a real browser (Playwright) on this date."
+    },
+    {
+      "id": "registry-daily",
+      "claim": "Registry data is updated daily by 09:00",
+      "claim_type": "date",
+      "source_url": "https://data.gov.il/api/3/action/package_show?id=private-and-commercial-vehicles",
+      "source_fetched_at": "2026-11-29T22:11:21Z",
+      "raw_snippet": "הנתונים במאגר מתעדכנים ברמה יומית עד השעה 09:00 בבוקר.",
+      "confidence": "high",
+      "verified_via": "api",
+      "verified_at": "2026-11-29T22:11:21Z",
+      "verification_note": "CKAN package_show returns Hebrew as JSON \\u escapes; snippet is the decoded value of result.remark, read after json decoding."
+    },
+    {
+      "id": "registry-fields",
+      "claim": "Registry fields include shnat_yitzur, mivchan_acharon_dt, tokef_dt, baalut, misgeret, tzeva_rechev, sug_delek_nm, moed_aliya_lakvish, kinuy_mishari",
+      "claim_type": "api-field",
+      "source_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=053cea08-09bc-40ec-8f7a-156f0677aff3&limit=1",
+      "source_fetched_at": "2026-11-29T22:12:34Z",
+      "raw_snippet": "{\"id\": \"shnat_yitzur\", \"type\": \"numeric\"}, {\"id\": \"degem_manoa\", \"type\": \"text\"}, {\"id\": \"mivchan_acharon_dt\", \"type\": \"text\"}, {\"id\": \"tokef_dt\", \"type\": \"text\"}, {\"id\": \"baalut\", \"type\": \"text\"}, {\"id\": \"misgeret\", \"type\": \"text\"}",
+      "confidence": "high"
+    },
+    {
+      "id": "registry-fields-2",
+      "claim": "Registry fields tzeva_rechev, zmig_kidmi, zmig_ahori, sug_delek_nm, moed_aliya_lakvish, kinuy_mishari",
+      "claim_type": "api-field",
+      "source_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=053cea08-09bc-40ec-8f7a-156f0677aff3&limit=1",
+      "source_fetched_at": "2026-11-29T22:12:34Z",
+      "raw_snippet": "{\"id\": \"tzeva_rechev\", \"type\": \"text\"}, {\"id\": \"zmig_kidmi\", \"type\": \"text\"}, {\"id\": \"zmig_ahori\", \"type\": \"text\"}, {\"id\": \"sug_delek_nm\", \"type\": \"text\"}, {\"id\": \"horaat_rishum\", \"type\": \"numeric\"}, {\"id\": \"moed_aliya_lakvish\", \"type\": \"text\"}, {\"id\": \"kinuy_mishari\", \"type\": \"text\"}",
+      "confidence": "high"
+    },
+    {
+      "id": "not-found-empty",
+      "claim": "The endpoint https://data.gov.il/api/3/action/datastore_search answers a plate with no record (negative control, plate 1) with an empty records list, and accepts a filters parameter on the plate field",
+      "claim_type": "api-field",
+      "source_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=053cea08-09bc-40ec-8f7a-156f0677aff3&limit=1&filters=%7B%22mispar_rechev%22%3A+1%7D",
+      "source_fetched_at": "2026-11-29T22:15:34Z",
+      "raw_snippet": "\"filters\": {\"mispar_rechev\": 1}, \"include_total\": true",
+      "confidence": "high"
+    },
+    {
+      "id": "not-found-empty-2",
+      "claim": "Negative control returns an empty records list",
+      "claim_type": "api-field",
+      "source_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=053cea08-09bc-40ec-8f7a-156f0677aff3&limit=1&filters=%7B%22mispar_rechev%22%3A+1%7D",
+      "source_fetched_at": "2026-11-29T22:15:34Z",
+      "raw_snippet": "\"total_estimation_threshold\": null, \"records\": [], \"fields\": [{\"id\": \"_id\", \"type\": \"int\"}",
+      "confidence": "high"
+    },
+    {
+      "id": "history-resources",
+      "claim": "History dataset shinui_mivne has two resources, 56063a99-8a3e-4ff4-912e-5966c0279bad (file 1) and bb2355dc-9ec7-4f06-9c3f-3344672171da (file 2)",
+      "claim_type": "api-endpoint",
+      "source_url": "https://data.gov.il/api/3/action/package_show?id=shinui_mivne",
+      "source_fetched_at": "2026-11-29T22:11:25Z",
+      "raw_snippet": "\"id\": \"56063a99-8a3e-4ff4-912e-5966c0279bad\"",
+      "confidence": "high"
+    },
+    {
+      "id": "history-resources-2",
+      "claim": "History file 2 resource id",
+      "claim_type": "api-endpoint",
+      "source_url": "https://data.gov.il/api/3/action/package_show?id=shinui_mivne",
+      "source_fetched_at": "2026-11-29T22:11:25Z",
+      "raw_snippet": "\"id\": \"bb2355dc-9ec7-4f06-9c3f-3344672171da\"",
+      "confidence": "high"
+    },
+    {
+      "id": "history-2017",
+      "claim": "History datasets cover active private vehicles from 2017",
+      "claim_type": "date",
+      "source_url": "https://data.gov.il/api/3/action/package_show?id=shinui_mivne",
+      "source_fetched_at": "2026-11-29T22:11:25Z",
+      "raw_snippet": "המאגרים מציגים נתונים אודות כלי רכב פרטיים פעילים החל משנת 2017.",
+      "confidence": "high",
+      "verified_via": "api",
+      "verified_at": "2026-11-29T22:11:25Z",
+      "verification_note": "CKAN package_show returns Hebrew as JSON \\u escapes; snippet is the decoded value of result.notes, read after json decoding."
+    },
+    {
+      "id": "history-file1-contents",
+      "claim": "File 1 holds plate, engine number, km at last test and change indicators for LPG, colour and tyre",
+      "claim_type": "feature",
+      "source_url": "https://data.gov.il/api/3/action/package_show?id=shinui_mivne",
+      "source_fetched_at": "2026-11-29T22:11:25Z",
+      "raw_snippet": "בקובץ ה-1 מופיע מספר רישוי, מספר מנוע, נסועה במועד טסט אחרון, אינדיקציה לשינוי מבנה: גפ\"מ, צבע וצמיג.",
+      "confidence": "high",
+      "verified_via": "api",
+      "verified_at": "2026-11-29T22:11:25Z",
+      "verification_note": "CKAN package_show returns Hebrew as JSON \\u escapes; snippet is the decoded value of resources[0].notes, read after json decoding."
+    },
+    {
+      "id": "history-file2-contents",
+      "claim": "File 2 holds plates, ownership dates and ownership type, and excludes vehicles that had a previous plate number",
+      "claim_type": "feature",
+      "source_url": "https://data.gov.il/api/3/action/package_show?id=shinui_mivne",
+      "source_fetched_at": "2026-11-29T22:11:25Z",
+      "raw_snippet": "בקובץ מופיעים הנתונים הבאים: מספרי רישוי, תאריכי בעלויות וסוג בעלות. בקובץ לא מופיעים כלי רכב שהיה להם מספר קודם.",
+      "confidence": "high",
+      "verified_via": "api",
+      "verified_at": "2026-11-29T22:11:25Z",
+      "verification_note": "CKAN package_show returns Hebrew as JSON \\u escapes; snippet is the decoded value of resources[1].notes, read after json decoding."
+    },
+    {
+      "id": "flags-scope",
+      "claim": "History file 1 covers active private vehicles from 2017",
+      "claim_type": "date",
+      "source_url": "https://www.gov.il/he/departments/dynamiccollectors/private_vehicle_history_1",
+      "source_fetched_at": "2026-11-29T22:00:08Z",
+      "raw_snippet": "במאגר זה ניתן לאתר מידע על רכבים פרטיים פעילים משנת 2017 והלאה",
+      "confidence": "high",
+      "verified_via": "browser",
+      "verified_at": "2026-11-29T22:00:08Z",
+      "verification_note": "gov.il is behind Cloudflare and blocks curl; read in a real browser (Playwright) on this date."
+    },
+    {
+      "id": "flags-zero",
+      "claim": "Change flag 0 means no change",
+      "claim_type": "feature",
+      "source_url": "https://www.gov.il/he/departments/dynamiccollectors/private_vehicle_history_1",
+      "source_fetched_at": "2026-11-29T22:00:08Z",
+      "raw_snippet": "0 = לא בוצע שינוי",
+      "confidence": "high",
+      "verified_via": "browser",
+      "verified_at": "2026-11-29T22:00:08Z",
+      "verification_note": "gov.il is behind Cloudflare and blocks curl; read in a real browser (Playwright) on this date."
+    },
+    {
+      "id": "flags-one",
+      "claim": "Change flag 1 means a change in colour or tyre size, or LPG added",
+      "claim_type": "feature",
+      "source_url": "https://www.gov.il/he/departments/dynamiccollectors/private_vehicle_history_1",
+      "source_fetched_at": "2026-11-29T22:00:08Z",
+      "raw_snippet": "1 = בוצע שינוי בצבע, במידת הצמיג או נוסף גפ\"מ (גז פחמימני מעובה)",
+      "confidence": "high",
+      "verified_via": "browser",
+      "verified_at": "2026-11-29T22:00:08Z",
+      "verification_note": "gov.il is behind Cloudflare and blocks curl; read in a real browser (Playwright) on this date."
+    },
+    {
+      "id": "history-fields",
+      "claim": "File 1 fields kilometer_test_aharon, mispar_manoa, shinui_mivne_ind, gapam_ind, shnui_zeva_ind, shinui_zmig_ind, mkoriut_nm",
+      "claim_type": "api-field",
+      "source_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=56063a99-8a3e-4ff4-912e-5966c0279bad&limit=1",
+      "source_fetched_at": "2026-11-29T22:12:37Z",
+      "raw_snippet": "{\"id\": \"mispar_manoa\", \"type\": \"text\"}, {\"id\": \"kilometer_test_aharon\", \"type\": \"numeric\"}, {\"id\": \"shinui_mivne_ind\", \"type\": \"numeric\"}, {\"id\": \"gapam_ind\", \"type\": \"numeric\"}, {\"id\": \"shnui_zeva_ind\", \"type\": \"numeric\"}, {\"id\": \"shinui_zmig_ind\", \"type\": \"numeric\"}, {\"id\": \"rishum_rishon_dt\", \"type\": \"text\"}, {\"id\": \"mkoriut_nm\", \"type\": \"text\"}",
+      "confidence": "high"
+    },
+    {
+      "id": "ownership-title",
+      "claim": "The Ministry titles file 2 'number of previous ownerships and ownership type'",
+      "claim_type": "feature",
+      "source_url": "https://www.gov.il/he/departments/dynamiccollectors/private_vehicle_history_2",
+      "source_fetched_at": "2026-11-29T21:59:48Z",
+      "raw_snippet": "מאגר היסטוריית כלי רכב פרטיים (2): מספר בעלויות קודמות וסוג הבעלות",
+      "confidence": "high",
+      "verified_via": "browser",
+      "verified_at": "2026-11-29T21:59:48Z",
+      "verification_note": "gov.il is behind Cloudflare and blocks curl; read in a real browser (Playwright) on this date."
+    },
+    {
+      "id": "ownership-scope",
+      "claim": "File 2 covers active private vehicles from 2017",
+      "claim_type": "date",
+      "source_url": "https://www.gov.il/he/departments/dynamiccollectors/private_vehicle_history_2",
+      "source_fetched_at": "2026-11-29T21:59:48Z",
+      "raw_snippet": "ניתן לאתר במאגר זה מידע על רכבים פרטיים פעילים משנת 2017 ומעלה",
+      "confidence": "high",
+      "verified_via": "browser",
+      "verified_at": "2026-11-29T21:59:48Z",
+      "verification_note": "gov.il is behind Cloudflare and blocks curl; read in a real browser (Playwright) on this date."
+    },
+    {
+      "id": "ownership-quarters",
+      "claim": "The page describes ownership dates by quarter",
+      "claim_type": "feature",
+      "source_url": "https://www.gov.il/he/departments/dynamiccollectors/private_vehicle_history_2",
+      "source_fetched_at": "2026-11-29T21:59:48Z",
+      "raw_snippet": "תאריכי כל הבעלויות של הרכב לפי רבעונים בשנה",
+      "confidence": "high",
+      "verified_via": "browser",
+      "verified_at": "2026-11-29T21:59:48Z",
+      "verification_note": "gov.il is behind Cloudflare and blocks curl; read in a real browser (Playwright) on this date."
+    },
+    {
+      "id": "ownership-first-row",
+      "claim": "For the first ownership the on-road date appears in the ownership-date column; later ownerships follow",
+      "claim_type": "feature",
+      "source_url": "https://www.gov.il/he/departments/dynamiccollectors/private_vehicle_history_2",
+      "source_fetched_at": "2026-11-29T21:59:48Z",
+      "raw_snippet": "עבור רכב שהחליפו בעלויות: עבור הבעלות הראשונה מועד העלייה לכביש של הרכב יופיע בעמודת \"תאריך בעלות\" לפי רבעון, בבעלות השנייה ומעלה יופיעו הבעלויות לפי רבעונים.",
+      "confidence": "high",
+      "verified_via": "browser",
+      "verified_at": "2026-11-29T21:59:48Z",
+      "verification_note": "gov.il is behind Cloudflare and blocks curl; read in a real browser (Playwright) on this date."
+    },
+    {
+      "id": "ownership-fields",
+      "claim": "File 2 fields baalut_dt (published as YYYYMM) and baalut",
+      "claim_type": "api-field",
+      "source_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=bb2355dc-9ec7-4f06-9c3f-3344672171da&limit=12",
+      "source_fetched_at": "2026-11-29T22:12:40Z",
+      "raw_snippet": "{\"id\": \"baalut_dt\", \"type\": \"numeric\"}, {\"id\": \"baalut\", \"type\": \"text\"}",
+      "confidence": "high"
+    },
+    {
+      "id": "ownership-value-lease",
+      "claim": "Ownership type value החכר appears in file 2",
+      "claim_type": "api-field",
+      "source_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=bb2355dc-9ec7-4f06-9c3f-3344672171da&limit=1&filters=%7B%22baalut%22%3A+%22%D7%94%D7%97%D7%9B%D7%A8%22%7D",
+      "source_fetched_at": "2026-11-29T22:13:25Z",
+      "raw_snippet": "\"baalut\":\"החכר\"}], \"fields\": [{\"id\": \"_id\"",
+      "confidence": "high"
+    },
+    {
+      "id": "ownership-value-company",
+      "claim": "Ownership type value חברה appears in file 2",
+      "claim_type": "api-field",
+      "source_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=bb2355dc-9ec7-4f06-9c3f-3344672171da&limit=1&filters=%7B%22baalut%22%3A+%22%D7%97%D7%91%D7%A8%D7%94%22%7D",
+      "source_fetched_at": "2026-11-29T22:13:28Z",
+      "raw_snippet": "\"baalut\":\"חברה\"}], \"fields\": [{\"id\": \"_id\"",
+      "confidence": "high"
+    },
+    {
+      "id": "ownership-value-private",
+      "claim": "Ownership type value פרטי appears in file 2",
+      "claim_type": "api-field",
+      "source_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=bb2355dc-9ec7-4f06-9c3f-3344672171da&limit=1&filters=%7B%22baalut%22%3A+%22%D7%A4%D7%A8%D7%98%D7%99%22%7D",
+      "source_fetched_at": "2026-11-29T22:15:27Z",
+      "raw_snippet": "\"baalut\":\"פרטי\"}], \"fields\": [{\"id\": \"_id\"",
+      "confidence": "high"
+    },
+    {
+      "id": "ownership-value-dealer",
+      "claim": "Ownership type value סוחר (dealer) appears in file 2",
+      "claim_type": "api-field",
+      "source_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=bb2355dc-9ec7-4f06-9c3f-3344672171da&limit=1&filters=%7B%22baalut%22%3A+%22%D7%A1%D7%95%D7%97%D7%A8%22%7D",
+      "source_fetched_at": "2026-11-29T22:15:24Z",
+      "raw_snippet": "\"baalut\":\"סוחר\"}], \"fields\": [{\"id\": \"_id\"",
+      "confidence": "high"
+    },
+    {
+      "id": "origin-value-rental",
+      "claim": "Origin value השכרה appears in file 1",
+      "claim_type": "api-field",
+      "source_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=56063a99-8a3e-4ff4-912e-5966c0279bad&limit=1&filters=%7B%22mkoriut_nm%22%3A+%22%D7%94%D7%A9%D7%9B%D7%A8%D7%94%22%7D",
+      "source_fetched_at": "2026-11-29T22:13:32Z",
+      "raw_snippet": "\"mkoriut_nm\":\"השכרה\"}], \"fields\": [{\"id\": \"_id\"",
+      "confidence": "high"
+    },
+    {
+      "id": "origin-value-lease",
+      "claim": "Origin value החכר appears in file 1",
+      "claim_type": "api-field",
+      "source_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=56063a99-8a3e-4ff4-912e-5966c0279bad&limit=1&filters=%7B%22mkoriut_nm%22%3A+%22%D7%94%D7%97%D7%9B%D7%A8%22%7D",
+      "source_fetched_at": "2026-11-29T22:13:35Z",
+      "raw_snippet": "\"mkoriut_nm\":\"החכר\"}], \"fields\": [{\"id\": \"_id\"",
+      "confidence": "high"
+    },
+    {
+      "id": "origin-value-import",
+      "claim": "Origin value יבוא אישי-משומש appears in file 1",
+      "claim_type": "api-field",
+      "source_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=56063a99-8a3e-4ff4-912e-5966c0279bad&limit=1&filters=%7B%22mkoriut_nm%22%3A+%22%D7%99%D7%91%D7%95%D7%90+%D7%90%D7%99%D7%A9%D7%99-%D7%9E%D7%A9%D7%95%D7%9E%D7%A9%22%7D",
+      "source_fetched_at": "2026-11-29T22:15:31Z",
+      "raw_snippet": "\"mkoriut_nm\":\"יבוא אישי-משומש\"}], \"fields\": [{\"id\": \"_id\"",
+      "confidence": "high"
+    },
+    {
+      "id": "recall-resource",
+      "claim": "Recall dataset hagbalat_recall resource 36bf1404-0be4-49d2-82dc-2f1ead4a8b93 with uppercase fields MISPAR_RECHEV, RECALL_ID, SUG_RECALL, SUG_TAKALA, TEUR_TAKALA, TAARICH_PTICHA",
+      "claim_type": "api-field",
+      "source_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=36bf1404-0be4-49d2-82dc-2f1ead4a8b93&limit=1",
+      "source_fetched_at": "2026-11-29T22:12:44Z",
+      "raw_snippet": "{\"id\": \"MISPAR_RECHEV\", \"type\": \"numeric\"}, {\"id\": \"RECALL_ID\", \"type\": \"numeric\"}, {\"id\": \"SUG_RECALL\", \"type\": \"text\"}, {\"id\": \"SUG_TAKALA\", \"type\": \"text\"}, {\"id\": \"TEUR_TAKALA\", \"type\": \"text\"}, {\"id\": \"TAARICH_PTICHA\", \"type\": \"text\"}",
+      "confidence": "high"
+    },
+    {
+      "id": "recall-definition",
+      "claim": "Recall dataset lists vehicles for which more than half a year passed since the importer's recall letter without the repair",
+      "claim_type": "threshold",
+      "source_url": "https://data.gov.il/api/3/action/package_show?id=hagbalat_recall",
+      "source_fetched_at": "2026-11-29T22:11:28Z",
+      "raw_snippet": "כל הרכבים שעברה מעל חצי שנה מאז שקיבלו מכתב מהיבואן על קריאה חוזרת ולא ביצעו את התיקון המבוקש.",
+      "confidence": "high",
+      "verified_via": "api",
+      "verified_at": "2026-11-29T22:11:28Z",
+      "verification_note": "CKAN package_show returns Hebrew as JSON \\u escapes; snippet is the decoded value of result.notes, read after json decoding."
+    },
+    {
+      "id": "recall-remark",
+      "claim": "Such vehicles cannot renew the licence or transfer ownership",
+      "claim_type": "law",
+      "source_url": "https://data.gov.il/api/3/action/package_show?id=hagbalat_recall",
+      "source_fetched_at": "2026-11-29T22:11:28Z",
+      "raw_snippet": "לרכבים אלה לא ניתן לחדש את רישיון הרכב ולא ניתן לבצע העברת בעלות.",
+      "confidence": "high",
+      "verified_via": "api",
+      "verified_at": "2026-11-29T22:11:28Z",
+      "verification_note": "CKAN package_show returns Hebrew as JSON \\u escapes; snippet is the decoded value of result.remark, read after json decoding."
+    },
+    {
+      "id": "recall-regs",
+      "claim": "Per Traffic Regulations 266(b)(c) and 277(10), not repairing a recall within 6 months of the notice can lead to restrictions",
+      "claim_type": "law",
+      "source_url": "https://www.gov.il/he/service/recall-vehicle",
+      "source_fetched_at": "2026-11-29T22:07:33Z",
+      "raw_snippet": "על פי תקנה 266 (ב) (ג) ותקנה 277 (10) לתקנות התעבורה תשכ\"א-1961 אי ביצוע התיקון בתוך 6 חודשים ממועד שליחת ההודעה עלול להוביל להגבלות הבאות:",
+      "confidence": "high",
+      "verified_via": "browser",
+      "verified_at": "2026-11-29T22:07:33Z",
+      "verification_note": "gov.il is behind Cloudflare and blocks curl; read in a real browser (Playwright) on this date."
+    },
+    {
+      "id": "recall-test",
+      "claim": "The vehicle cannot pass the annual test and the licence cannot be renewed",
+      "claim_type": "law",
+      "source_url": "https://www.gov.il/he/service/recall-vehicle",
+      "source_fetched_at": "2026-11-29T22:07:33Z",
+      "raw_snippet": "חידוש רישיון הרכב - הרכב לא יוכל לעבור מבחן כשירות שנתי (טסט), ולא יתאפשר לחדש את רישיון הרכב.",
+      "confidence": "high",
+      "verified_via": "browser",
+      "verified_at": "2026-11-29T22:07:33Z",
+      "verification_note": "gov.il is behind Cloudflare and blocks curl; read in a real browser (Playwright) on this date."
+    },
+    {
+      "id": "recall-transfer",
+      "claim": "Ownership transfer is blocked",
+      "claim_type": "law",
+      "source_url": "https://www.gov.il/he/service/recall-vehicle",
+      "source_fetched_at": "2026-11-29T22:07:33Z",
+      "raw_snippet": "העברת בעלות - לא יתאפשר לבצע העברת בעלות על הרכב.",
+      "confidence": "high",
+      "verified_via": "browser",
+      "verified_at": "2026-11-29T22:07:33Z",
+      "verification_note": "gov.il is behind Cloudflare and blocks curl; read in a real browser (Playwright) on this date."
+    },
+    {
+      "id": "recall-garage",
+      "claim": "Contact the importer's authorised garage",
+      "claim_type": "feature",
+      "source_url": "https://www.gov.il/he/service/recall-vehicle",
+      "source_fetched_at": "2026-11-29T22:07:33Z",
+      "raw_snippet": "אם הרכב נכלל בקריאה חוזרת, יש לפנות בהקדם למוסך מורשה של היבואן לתיאום מועד לביצוע התיקון.",
+      "confidence": "high",
+      "verified_via": "browser",
+      "verified_at": "2026-11-29T22:07:33Z",
+      "verification_note": "gov.il is behind Cloudflare and blocks curl; read in a real browser (Playwright) on this date."
+    },
+    {
+      "id": "recall-free",
+      "claim": "The repair is free",
+      "claim_type": "feature",
+      "source_url": "https://www.gov.il/he/service/recall-vehicle",
+      "source_fetched_at": "2026-11-29T22:07:33Z",
+      "raw_snippet": "התיקון יתבצע ללא עלות",
+      "confidence": "high",
+      "verified_via": "browser",
+      "verified_at": "2026-11-29T22:07:33Z",
+      "verification_note": "gov.il is behind Cloudflare and blocks curl; read in a real browser (Playwright) on this date."
+    },
+    {
+      "id": "recall-importer",
+      "claim": "The importer is responsible for removing the restriction",
+      "claim_type": "feature",
+      "source_url": "https://www.gov.il/he/service/recall-vehicle",
+      "source_fetched_at": "2026-11-29T22:07:33Z",
+      "raw_snippet": "באחריות היבואן להסיר את ההגבלה.",
+      "confidence": "high",
+      "verified_via": "browser",
+      "verified_at": "2026-11-29T22:07:33Z",
+      "verification_note": "gov.il is behind Cloudflare and blocks curl; read in a real browser (Playwright) on this date."
+    },
+    {
+      "id": "scrap-resources",
+      "claim": "Final cancellation dataset reshev_bitul_sofi has three resources: 851ecab1-0622-4dbe-a6c7-f950cf82abf9, 4e6b9724-4c1e-43f0-909a-154d4cc4e046 (2010-2016), ec8cbc34-72e1-4b69-9c48-22821ba0bd6c (2000-2009)",
+      "claim_type": "api-endpoint",
+      "source_url": "https://data.gov.il/api/3/action/package_show?id=reshev_bitul_sofi",
+      "source_fetched_at": "2026-11-29T22:11:32Z",
+      "raw_snippet": "\"id\": \"851ecab1-0622-4dbe-a6c7-f950cf82abf9\"",
+      "confidence": "high"
+    },
+    {
+      "id": "scrap-resources-2",
+      "claim": "2010-2016 scrapped resource id",
+      "claim_type": "api-endpoint",
+      "source_url": "https://data.gov.il/api/3/action/package_show?id=reshev_bitul_sofi",
+      "source_fetched_at": "2026-11-29T22:11:32Z",
+      "raw_snippet": "\"id\": \"4e6b9724-4c1e-43f0-909a-154d4cc4e046\"",
+      "confidence": "high"
+    },
+    {
+      "id": "scrap-resources-3",
+      "claim": "2000-2009 scrapped resource id",
+      "claim_type": "api-endpoint",
+      "source_url": "https://data.gov.il/api/3/action/package_show?id=reshev_bitul_sofi",
+      "source_fetched_at": "2026-11-29T22:11:32Z",
+      "raw_snippet": "\"id\": \"ec8cbc34-72e1-4b69-9c48-22821ba0bd6c\"",
+      "confidence": "high"
+    },
+    {
+      "id": "scrap-definition",
+      "claim": "Vehicles that went off the road from 2010 in final-cancellation status; data include cancellation date and chassis number",
+      "claim_type": "date",
+      "source_url": "https://data.gov.il/api/3/action/package_show?id=reshev_bitul_sofi",
+      "source_fetched_at": "2026-11-29T22:11:32Z",
+      "raw_snippet": "מאגר זה מכיל פרטים טכניים אודות רכבים שירדו מהכביש החל משנת 2010 ובסטטוס ביטול סופי.",
+      "confidence": "high",
+      "verified_via": "api",
+      "verified_at": "2026-11-29T22:11:32Z",
+      "verification_note": "CKAN package_show returns Hebrew as JSON \\u escapes; snippet is the decoded value of result.notes, read after json decoding."
+    },
+    {
+      "id": "scrap-2000-2009",
+      "claim": "A separate 2000-2009 file",
+      "claim_type": "date",
+      "source_url": "https://data.gov.il/api/3/action/package_show?id=reshev_bitul_sofi",
+      "source_fetched_at": "2026-11-29T22:11:32Z",
+      "raw_snippet": "כלי רכב שירדו מהכביש ובסטטוס ביטול סופי 2000-2009",
+      "confidence": "high",
+      "verified_via": "api",
+      "verified_at": "2026-11-29T22:11:32Z",
+      "verification_note": "CKAN package_show returns Hebrew as JSON \\u escapes; snippet is the decoded value of resources[2].name, read after json decoding."
+    },
+    {
+      "id": "scrap-field",
+      "claim": "Scrapped dataset field bitul_dt",
+      "claim_type": "api-field",
+      "source_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=851ecab1-0622-4dbe-a6c7-f950cf82abf9&limit=1",
+      "source_fetched_at": "2026-11-29T22:12:50Z",
+      "raw_snippet": "{\"id\": \"bitul_dt\", \"type\": \"text\"}",
+      "confidence": "high"
+    },
+    {
+      "id": "import-resource",
+      "claim": "Personal import resource id",
+      "claim_type": "api-endpoint",
+      "source_url": "https://data.gov.il/api/3/action/package_show?id=personal_import_vehicles",
+      "source_fetched_at": "2026-11-29T22:11:35Z",
+      "raw_snippet": "\"id\": \"03adc637-b6fe-402b-9937-7c3d3afc9140\"",
+      "confidence": "high"
+    },
+    {
+      "id": "import-definition",
+      "claim": "Personal import dataset: active personally imported vehicles, with import type used/new, last test, licence validity, on-road date",
+      "claim_type": "feature",
+      "source_url": "https://data.gov.il/api/3/action/package_show?id=personal_import_vehicles",
+      "source_fetched_at": "2026-11-29T22:11:35Z",
+      "raw_snippet": "מאגר זה מכיל פרטים טכניים אודות כלי הרכב הפעילים ביבוא אישי: מספר רכב, מספר שילדה, קוד תוצר, שם תוצר, קוד סוג רכב, סוג רכב, דגם, משקל כולל, שנת ייצור, נפח מנוע, ארץ תוצר, דגם מנוע, תאריך טסט אחרון, תוקף רישוי, סוג יבוא (משומש/חדש), מועד עליה לכביש.",
+      "confidence": "high",
+      "verified_via": "api",
+      "verified_at": "2026-11-29T22:11:35Z",
+      "verification_note": "CKAN package_show returns Hebrew as JSON \\u escapes; snippet is the decoded value of result.notes, read after json decoding."
+    },
+    {
+      "id": "inactive1-resource",
+      "claim": "Inactive with model code resource id",
+      "claim_type": "api-endpoint",
+      "source_url": "https://data.gov.il/api/3/action/package_show?id=rechev_le_pail_with_degem",
+      "source_fetched_at": "2026-11-29T22:11:39Z",
+      "raw_snippet": "\"id\": \"f6efe89a-fb3d-43a4-bb61-9bf12a9b9099\"",
+      "confidence": "high"
+    },
+    {
+      "id": "inactive2-resource",
+      "claim": "Inactive without model code resource id",
+      "claim_type": "api-endpoint",
+      "source_url": "https://data.gov.il/api/3/action/package_show?id=rechev_le_pail_without-degem",
+      "source_fetched_at": "2026-11-29T22:11:43Z",
+      "raw_snippet": "\"id\": \"6f6acd03-f351-4a8f-8ecf-df792f4f573a\"",
+      "confidence": "high"
+    },
+    {
+      "id": "inactive-definition",
+      "claim": "Inactive: no valid licence for 13 months back, not stolen, not finally cancelled, updated daily",
+      "claim_type": "threshold",
+      "source_url": "https://data.gov.il/api/3/action/package_show?id=rechev_le_pail_with_degem",
+      "source_fetched_at": "2026-11-29T22:11:39Z",
+      "raw_snippet": "המאגר מציג פרטים אודות כלי רכב עם קוד דגם, חסרי תוקף 13 חודש אחורה, לא גנובים וללא ביטול סופי. המאגר מתעדכן כל יום.",
+      "confidence": "high",
+      "verified_via": "api",
+      "verified_at": "2026-11-29T22:11:39Z",
+      "verification_note": "CKAN package_show returns Hebrew as JSON \\u escapes; snippet is the decoded value of result.notes, read after json decoding."
+    },
+    {
+      "id": "moto-resource",
+      "claim": "Two-wheelers resource id",
+      "claim_type": "api-endpoint",
+      "source_url": "https://data.gov.il/api/3/action/package_show?id=motorcycle",
+      "source_fetched_at": "2026-11-29T22:11:46Z",
+      "raw_snippet": "\"id\": \"bf9df4e2-d90d-4c0a-a400-19e15af8e95f\"",
+      "confidence": "high"
+    },
+    {
+      "id": "moto-definition",
+      "claim": "Two-wheelers: active two-wheeled vehicles (motorcycles)",
+      "claim_type": "feature",
+      "source_url": "https://data.gov.il/api/3/action/package_show?id=motorcycle",
+      "source_fetched_at": "2026-11-29T22:11:46Z",
+      "raw_snippet": "מאגר זה מכיל פרטים טכניים אודות כלי הרכב הדו גלגליים הפעילים (אופנועים)",
+      "confidence": "high",
+      "verified_via": "api",
+      "verified_at": "2026-11-29T22:11:46Z",
+      "verification_note": "CKAN package_show returns Hebrew as JSON \\u escapes; snippet is the decoded value of result.notes, read after json decoding."
+    },
+    {
+      "id": "appraiser-certified",
+      "claim": "Vehicle appraisers are certified by the Ministry of Transport (certificate after traineeship and exams)",
+      "claim_type": "law",
+      "source_url": "https://www.gov.il/he/service/car-appraiser-request",
+      "source_fetched_at": "2026-11-29T22:08:29Z",
+      "raw_snippet": "שירות זה מספק מידע על תהליך קבלת הסמכת שמאי רכב מפתיחת תיק מתמחה, ביצוע התמחות, מעבר בחינות בהצלחה ועד קבלת תעודת שמאי רכב.",
+      "confidence": "high",
+      "verified_via": "browser",
+      "verified_at": "2026-11-29T22:08:29Z",
+      "verification_note": "gov.il is behind Cloudflare and blocks curl; read in a real browser (Playwright) on this date."
+    },
+    {
+      "id": "scrap-text-plate",
+      "claim": "In the 2010-2016 final-cancellation file the plate field mispar_rechev is TEXT (zero-padded, e.g. 03602428), unlike the numeric field elsewhere",
+      "claim_type": "api-field",
+      "source_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=4e6b9724-4c1e-43f0-909a-154d4cc4e046&limit=1",
+      "source_fetched_at": "2026-11-29T22:38:30Z",
+      "raw_snippet": "{\"id\": \"mispar_rechev\", \"type\": \"text\"}, {\"id\": \"",
+      "confidence": "high"
+    },
+    {
+      "id": "scrap-text-plate-2",
+      "claim": "In the 2000-2009 final-cancellation file the plate field mispar_rechev is TEXT",
+      "claim_type": "api-field",
+      "source_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=ec8cbc34-72e1-4b69-9c48-22821ba0bd6c&limit=1",
+      "source_fetched_at": "2026-11-29T22:38:33Z",
+      "raw_snippet": "{\"id\": \"mispar_rechev\", \"type\": \"text\"}, {\"id\": \"",
+      "confidence": "high"
+    },
+    {
+      "id": "origin-value-school",
+      "claim": "Origin value for a driving school is published as ביס לנהיגה\" (quote misplaced) in file 1",
+      "claim_type": "api-field",
+      "source_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=56063a99-8a3e-4ff4-912e-5966c0279bad&limit=1&filters=%7B%22mkoriut_nm%22%3A+%22%D7%91%D7%99%D7%A1+%D7%9C%D7%A0%D7%94%D7%99%D7%92%D7%94%5C%22%22%7D",
+      "source_fetched_at": "2026-11-29T22:40:13Z",
+      "raw_snippet": "\"mkoriut_nm\":\"ביס לנהיגה\\\"\"}], \"fields\": [{\"id\": \"_id\"",
+      "confidence": "high"
+    },
+    {
+      "id": "fuel-value-combined",
+      "claim": "The registry fuel field has a combined value חשמל/בנזין",
+      "claim_type": "api-field",
+      "source_url": "https://data.gov.il/api/3/action/datastore_search?resource_id=053cea08-09bc-40ec-8f7a-156f0677aff3&limit=1&fields=sug_delek_nm&filters=%7B%22sug_delek_nm%22%3A+%22%D7%97%D7%A9%D7%9E%D7%9C%2F%D7%91%D7%A0%D7%96%D7%99%D7%9F%22%7D",
+      "source_fetched_at": "2026-11-29T22:46:16Z",
+      "raw_snippet": "\"records\": [{\"sug_delek_nm\":\"חשמל/בנזין\"}], \"_links\"",
+      "confidence": "high"
+    },
+    {
+      "id": "recall-search-make-model",
+      "claim": "The Ministry's recall search works by manufacturer and model",
+      "claim_type": "feature",
+      "source_url": "https://www.gov.il/he/service/recall-vehicle",
+      "source_fetched_at": "2026-11-29T22:07:33Z",
+      "raw_snippet": "ניתן להיכנס למאגר קריאה חוזרת בטיחותית (recall) למלא את שם יצרן הרכב ואת הדגם.",
+      "confidence": "high",
+      "verified_via": "browser",
+      "verified_at": "2026-11-29T22:07:33Z",
+      "verification_note": "gov.il is behind Cloudflare and blocks curl; read in a real browser (Playwright) on this date."
+    },
+    {
+      "id": "no-licence-offence",
+      "claim": "Driving a vehicle without a valid licence is an offence",
+      "claim_type": "law",
+      "source_url": "https://www.gov.il/he/service/recall-vehicle",
+      "source_fetched_at": "2026-11-29T22:07:33Z",
+      "raw_snippet": "נהיגה ברכב ללא רישיון בתוקף מהווה עבירה על החוק.",
+      "confidence": "high",
+      "verified_via": "browser",
+      "verified_at": "2026-11-29T22:07:33Z",
+      "verification_note": "gov.il is behind Cloudflare and blocks curl; read in a real browser (Playwright) on this date."
+    },
+    {
+      "id": "stolen-service",
+      "claim": "The Israel Police service identifies a vehicle reported stolen by typing the licence plate number",
+      "claim_type": "feature",
+      "source_url": "https://www.gov.il/he/service/licence_plate_stolen_vehicle_identification",
+      "source_fetched_at": "2026-11-29T22:40:04Z",
+      "raw_snippet": "שירות זה מאפשר לזהות רכב שדווח במשטרת ישראל כרכב גנוב באמצעות הקלדת מספר לוחית הרישוי.",
+      "confidence": "high",
+      "verified_via": "browser",
+      "verified_at": "2026-11-29T22:40:04Z",
+      "verification_note": "gov.il is behind Cloudflare and blocks curl; read in a real browser (Playwright) on this date."
+    },
+    {
+      "id": "stolen-limit",
+      "claim": "The stolen-vehicle information reflects only reports to the police",
+      "claim_type": "feature",
+      "source_url": "https://www.gov.il/he/service/licence_plate_stolen_vehicle_identification",
+      "source_fetched_at": "2026-11-29T22:40:04Z",
+      "raw_snippet": "המידע האמור מתייחס רק לנושא הדיווח למשטרה, ואין בו משום אישור לכך שהרכב גנוב או לא גנוב.",
+      "confidence": "high",
+      "verified_via": "browser",
+      "verified_at": "2026-11-29T22:40:04Z",
+      "verification_note": "gov.il is behind Cloudflare and blocks curl; read in a real browser (Playwright) on this date."
+    },
+    {
+      "id": "law-title",
+      "claim": "Used Vehicle Sales Law (Right to Information and Fair Disclosure), 2008",
+      "claim_type": "law",
+      "source_url": "https://fs.knesset.gov.il/17/law/17_lsr_300688.pdf",
+      "source_fetched_at": "2026-11-29T22:39:27Z",
+      "raw_snippet": "חוק מכירת רכב משומש (זכאות למידע וגילוי נאות)",
+      "confidence": "high"
+    },
+    {
+      "id": "law-contract",
+      "claim": "A dealer may not complete a used-car sale unless a written contract was signed with the buyer",
+      "claim_type": "law",
+      "source_url": "https://fs.knesset.gov.il/17/law/17_lsr_300688.pdf",
+      "source_fetched_at": "2026-11-29T22:39:27Z",
+      "raw_snippet": "נחתם חוזה בכתב בינו לבין רוכש הרכב",
+      "confidence": "high"
+    },
+    {
+      "id": "law-form-before",
+      "claim": "The dealer hands over, by the signing and separately from the contract, a signed disclosure form",
+      "claim_type": "law",
+      "source_url": "https://fs.knesset.gov.il/17/law/17_lsr_300688.pdf",
+      "source_fetched_at": "2026-11-29T22:39:27Z",
+      "raw_snippet": "העוסק ברכב מסר לרוכש הרכב",
+      "confidence": "high"
+    },
+    {
+      "id": "law-form-owners",
+      "claim": "The disclosure form lists the number of previous owners and, as far as known, whether a previous owner was a leasing company",
+      "claim_type": "law",
+      "source_url": "https://fs.knesset.gov.il/17/law/17_lsr_300688.pdf",
+      "source_fetched_at": "2026-11-29T22:39:27Z",
+      "raw_snippet": "מספר הבעלים הקודמים של הרכב",
+      "confidence": "high"
+    },
+    {
+      "id": "law-form-damage",
+      "claim": "The disclosure form lists damage caused to the car as known to the dealer",
+      "claim_type": "law",
+      "source_url": "https://fs.knesset.gov.il/17/law/17_lsr_300688.pdf",
+      "source_fetched_at": "2026-11-29T22:39:27Z",
+      "raw_snippet": "פגיעות שנגרמו לרכב",
+      "confidence": "high"
+    },
+    {
+      "id": "law-form-km",
+      "claim": "The disclosure form lists the km the car has travelled as known to the dealer",
+      "claim_type": "law",
+      "source_url": "https://fs.knesset.gov.il/17/law/17_lsr_300688.pdf",
+      "source_fetched_at": "2026-11-29T22:39:27Z",
+      "raw_snippet": "מספר הקילומטרים שעבר הרכב",
+      "confidence": "high"
+    },
+    {
+      "id": "law-non-owner",
+      "claim": "A seller of a used car who is not registered as its owner on the vehicle licence is treated as a dealer for these duties unless proven otherwise",
+      "claim_type": "law",
+      "source_url": "https://fs.knesset.gov.il/17/law/17_lsr_300688.pdf",
+      "source_fetched_at": "2026-11-29T22:39:27Z",
+      "raw_snippet": "שאינו רשום כבעליו ברישיון הרכב",
+      "confidence": "high"
+    },
+    {
+      "id": "law-family",
+      "claim": "The non-owner rule does not apply to selling a first-degree family member's car",
+      "claim_type": "law",
+      "source_url": "https://fs.knesset.gov.il/17/law/17_lsr_300688.pdf",
+      "source_fetched_at": "2026-11-29T22:39:27Z",
+      "raw_snippet": "משפחתו מדרגה ראשונה",
+      "confidence": "high"
+    },
+    {
+      "id": "cpa-ad-disclosure",
+      "claim": "Consumer Protection Authority guidance (14 Feb 2023): a used-car dealer must disclose already at the advertising stage that the car is a total loss or suffered safety damage",
+      "claim_type": "law",
+      "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/cfta_giluidaat/he/%D7%92%D7%99%D7%9C%D7%95%D7%99%20%D7%93%D7%A2%D7%AA%20-%20%D7%90%D7%95%D7%91%D7%93%D7%9F%20%D7%9C%D7%94%D7%9C%D7%9B%D7%94%20%D7%95%D7%A0%D7%96%D7%A7%20%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA%D7%99%20-%20%D7%9C%D7%94%D7%A2%D7%9C%D7%90%D7%94%20%D7%9E%D7%A2%D7%95%D7%93%D7%9B%D7%9F.pdf",
+      "source_fetched_at": "2026-11-29T22:39:30Z",
+      "raw_snippet": "על כל עוסק במכירת רכב משומש לגלות כבר בשלב הפרסום",
+      "confidence": "high"
+    },
+    {
+      "id": "cpa-date",
+      "claim": "The guidance is dated February 2023",
+      "claim_type": "law",
+      "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/cfta_giluidaat/he/%D7%92%D7%99%D7%9C%D7%95%D7%99%20%D7%93%D7%A2%D7%AA%20-%20%D7%90%D7%95%D7%91%D7%93%D7%9F%20%D7%9C%D7%94%D7%9C%D7%9B%D7%94%20%D7%95%D7%A0%D7%96%D7%A7%20%D7%91%D7%98%D7%99%D7%97%D7%95%D7%AA%D7%99%20-%20%D7%9C%D7%94%D7%A2%D7%9C%D7%90%D7%94%20%D7%9E%D7%A2%D7%95%D7%93%D7%9B%D7%9F.pdf",
+      "source_fetched_at": "2026-11-29T22:39:30Z",
+      "raw_snippet": "בפברואר 2023",
+      "confidence": "high"
+    }
+  ]
+}
