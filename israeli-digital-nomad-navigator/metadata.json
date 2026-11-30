@@ -74,7 +74,9 @@
     "windsurf",
     "opencode",
     "codex",
-    "gemini-cli"
+    "gemini-cli",
+    "claude-ai",
+    "chatgpt"
   ],
   "volatility": "legislative",
   "authoritative_sources": [

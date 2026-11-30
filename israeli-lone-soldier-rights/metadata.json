@@ -49,7 +49,9 @@
     "opencode",
     "codex",
     "openclaw",
-    "gemini-cli"
+    "gemini-cli",
+    "claude-ai",
+    "chatgpt"
   ],
   "volatility": "legislative",
   "authoritative_sources": [
