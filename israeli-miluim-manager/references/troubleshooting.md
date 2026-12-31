@@ -32,6 +32,14 @@ Solution: the dismissal is void by law. File with the Labor Court; see `referenc
 Cause: Tagmul Nosaf and Tagmul Meyuchad are IDF payments, so people chase them at Bituach Leumi and are told there is no record.
 Solution: chase them at the IDF hotline **1111 ext. 4**, never *6050, and confirm the bank account registered with the unit is current. Note the 2026 tagmul nosaf terms are not restated in the 2026 IDF policy, so the threshold is 10+ cumulative shamap days in a calendar year (s.19).
 
+### Error: "Keren HaSiyua online form fails with `Error Saving ... (518)` or `Process Not Found (550)`"
+Cause: Heavy portal load on the Wiz/Mushlam file-save handler (`formgenfiles.aspx`). `518` is typically a transient server-side save failure (not a bad filename or corrupt PDF — it happens even on clean unsigned ASCII JPGs). `550` means the server-side transaction/session expired.
+Solution:
+1. **On `518`:** do **not** close or refill the form — leave the tab open and click `Retry`, verify files and signature remain intact, and resubmit every few minutes until it clears. (If a submission shows success with no ticket number or SMS during peak load, do not blindly duplicate it — the portal queues ingestion.)
+2. **On `550`:** the transaction is dead — open a fresh form from `miluim.idf.il` (`אזור אישי` -> `קרן הסיוע`).
+3. **Form limits:** online forms allow up to **6 receipt files** per claim (merge multi-receipt vendors into one chronological PDF or split into separate non-duplicate claims noting part 1/2) and **300 characters** in free text. Omit military unit/rank/location details and ID-card scans.
+4. **Hard-deadline email fallback:** email full details and error screenshots to `Keren.Siyua@digital.idf.il`. **Never attach `.zip` archives** — the `digital.idf.il` mail gateway rejects them with `Undeliverable: *** filetype ***`. Send plain `.pdf`/`.jpg`/`.png` attachments (short ASCII filenames) and verify you receive an `<ID:...>` confirmation auto-reply (keep the ticket ID for follow-up via **1111 ext. 4**, since the auto-reply notes unsolicited emails may close automatically).
+
 ---
 
 # תרחישי תקלות ודוגמאות נוספות (עברית)
@@ -82,6 +90,14 @@ Solution: chase them at the IDF hotline **1111 ext. 4**, never *6050, and confir
 1. שימו לב שמדיניות צה"ל ל-2026 לא חוזרת על תנאי התגמול הנוסף, ולכן הסף הוא 10 ימי שמ"פ מצטברים ומעלה בשנה קלנדרית (סעיף 19)
 2. המתנה עד 1 במאי בשנה שאחרי, ובדיקה שחשבון הבנק הרשום ביחידה מעודכן
 3. אם לא התקבל, פנייה למוקד המילואים של צה"ל ב-**1111 שלוחה 4**. אל תתקשרו ל-*6050, זה ביטוח לאומי ואין שם רישום של התשלום הזה
+
+### שגיאה: "טופס קרן הסיוע נכשל בשגיאת `Error Saving ... (518)` או `Process Not Found (550)`"
+סיבה: עומס על שרת שמירת הקבצים (`formgenfiles.aspx`) בטפסי Wiz/מושל"ם. שגיאה `518` היא לרוב תקלת שמירה זמנית בצד השרת (לא בהכרח קובץ פגום — קורה גם ב-JPG נקי בשם אנגלי). שגיאה `550` מעידה שפג תוקף הטרנזקציה בשרת.
+פתרון:
+1. **בשגיאת `518`:** אל תסגרו ואל תמלאו את הטופס מחדש — השאירו את הלשונית פתוחה, לחצו `Retry`, ודאו שהקבצים והחתימה נשמרו, ונסו לשלוח שוב מדי כמה דקות עד שיעבור. (אם הופיע אישור בלי מספר פנייה/SMS בעומס שיא, אין צורך לשלוח כפול — הקליטה מתעכבת.)
+2. **בשגיאת `550`:** הטרנזקציה מתה — פתחו טופס חדש דרך `miluim.idf.il` (`אזור אישי` -> `קרן הסיוע`).
+3. **מגבלות הטופס:** עד **6 קבצי קבלות** להגשה (אפשר לאחד ספק יחיד ל-PDF כרונולוגי או לפצל לפניות נפרדות תוך ציון "חלק 1/2") ועד **300 תווים** בטקסט החופשי. אין לציין יחידה/דרגה/תפקיד/מיקום לחימה ואין לצרף צילום ת"ז. טופס 3010 לרוב אינו נדרש בפורטל (נמשך אוטומטית לפי ת"ז).
+4. **גיבוי במייל לפני דד-ליין קשיח:** שלחו פירוט מלא ותצלום תקלה ל-`Keren.Siyua@digital.idf.il`. **לעולם אל תצרפו קבצי `.zip`** — שער האבטחה של `digital.idf.il` חוסם אותם (`Undeliverable: *** filetype ***`). צרפו קבצי `.pdf`/`.jpg`/`.png` רגילים בשמות אנגליים קצרים וודאו קבלת מענה אוטומטי עם `<ID:...>` לצורך המשך טיפול במוקד **1111 שלוחה 4**.
 
 
 ### דוגמה 3: מעסיק שואל על חובותיו

@@ -154,6 +154,13 @@ Full band-by-band tables, including every שובר נופש and סיוע נפש�
 
 **How to claim:** log in to miluim.idf.il, update personal status (married, children, location, education under "miktzo'a ezrachi", NOT "haskala") since eligibility computes from it, then check the "Manakim VeHatavot" tab. Some grants pay automatically via Mofet; others need a request.
 
+**Online portal guardrails (Wiz/Mushlam forms):**
+- **6-receipt cap:** receipt uploads are capped at **6 files per online submission**. Merge multiple receipts from the same vendor into a single chronological PDF, or split into separate non-duplicate claims noting "part 1 of 2" / "part 2 of 2".
+- **300-character free-text cap:** keep remarks concise and single-line (avoid mentioning grant ceilings in the claim text so you do not self-cap the request).
+- **OpSec & IDs:** never include military unit, battalion, brigade, rank, role, or combat-location details in free-text or email claims, and never attach ID-card images.
+- **Form 3010:** usually **not required** in the Wiz/Mushlam portal (service history is looked up automatically by ID number); if kept for reference, place it last after receipts and eligibility confirmations.
+- **Submission errors & deadline fallback:** on `Error Saving ... (518)` (`formgenfiles.aspx`), keep the tab open and click `Retry` -> submit every few minutes; on `Process Not Found (550)` the server transaction expired and a fresh form is required. Near hard deadlines, email `Keren.Siyua@digital.idf.il` with plain `.pdf`/`.jpg`/`.png` attachments (ASCII filenames) — **never attach `.zip` archives** (blocked by the `digital.idf.il` mail gateway). See `references/troubleshooting.md`.
+
 ### Step 6: Service-Connected Injury and PTSD: The Misrad HaBitachon Track
 
 **Critical distinction:** injuries from reserve duty, physical or mental, go to the **MoD Rehabilitation Department (Agaf HaShikum)**, NOT Bituach Leumi. Filing with the wrong agency is the most common cause of denied claims.
@@ -191,7 +198,7 @@ The Bank of Israel runs a periodically renewed reservist relief framework (mortg
 
 For tashpa"u (academic year 2025-26): a student who served **50+ qualifying shamap days between 23.10.2025 and 30.09.2026** gets help with tuition at a recognized higher-education, arts, or MAHAT technological institution. The 50 days are only the gate. **The share of tuition covered is then banded by מדרג, and 100% is the top tier only:** א'+ 100%, א' 85%, ב' 65%, ג' 30%, ד' 30%, ה' 22%.
 
-A reservist already on a state-funded scholarship gets this only for the uncovered remainder. Tiers א'+/א'/ב' with 50+ days who do NOT qualify get vocational-training vouchers via the Ministry of Labor instead. Tier א'+ STEM undergraduates also get tutoring.
+A reservist already on a state-funded scholarship gets this only for the uncovered remainder. Before claiming tuition-gap supplements alongside `ממדים ללימודים` or other state-funded scholarships, verify the institution's exact tuition ledger (excluding already-covered mandatory items) and disclose prior grants in full to avoid double-funding clawbacks. Tiers א'+/א'/ב' with 50+ days who do NOT qualify get vocational-training vouchers via the Ministry of Labor instead. Tier א'+ STEM undergraduates also get tutoring.
 
 Do NOT quote an academic-credit ("nekudot zikui limudiot") reduction table: none appears in the 2026 policy.
 
@@ -267,6 +274,7 @@ Result: Freelancer files claim, receives compensation directly from Bituach Leum
 - **MoD-funded legal representation exists** for dismissal, שימוע or חל"ת over reserve service. Never present self-funded litigation as the only remedy. Employees only, and it carries a repayment undertaking if the harm proves unrelated.
 - Amendment 283 combat tax credit tiers require **ishur lochem**, not just **ishur sherut miluim**, and the credit lands in the tax year AFTER the service year.
 - **Most 2026 Keren HaSiyua grants are tier-banded.** A single figure quoted without a מדרג is almost always the top-tier value. Confirm at 1111 ext. 4 then 1, and check the grant is open.
+- **Keren HaSiyua portal limits & email fallback:** Wiz/Mushlam forms cap uploads at **6 receipt files** and free-text at **300 characters**, and `digital.idf.il` blocks `.zip` email attachments (`Undeliverable: *** filetype ***`). Always attach plain `.pdf`/`.jpg`/`.png` files when using the emergency fallback email `Keren.Siyua@digital.idf.il` and verify receipt of an `<ID:...>` auto-reply.
 - Manak Nezek Akif (self-employed): windows OPEN on staggered dates but nearly all CLOSE on 31.12.2026, so "short rolling windows" overstates the urgency. Only January-October 2024 periods expire earlier, most already closed. A cash grant, not a tax deduction.
 - Tagmul Nosaf is paid in May of the FOLLOWING year, carries a special 25% tax, and confers NO credit points despite being priced in them. Combat service from 2027 (tax year 2028) takes the permanent 20-day table.
 
